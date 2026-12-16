@@ -1,0 +1,718 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5873022314519205960
+  },
+  "m_Name": "UniqueControlFaceData",
+  "blinkDisableFaceList": [
+    "eyeclose_01",
+    "eyeclose_sad_01",
+    "smile_eyeclose_01",
+    "wink_01",
+    "eyeclose_t_01",
+    "smug_01",
+    "01_eyeclose_01",
+    "01_smile_eyeclose_01",
+    "01_sc_sad_smile_01",
+    "01_c_sad_smile_01",
+    "01_c_kime_smile_01",
+    "01_c_sad_sad_01",
+    "01_c_kime_sad_01",
+    "02_wink_01",
+    "02_c_sad_smile_01",
+    "02_c_kime_smile_01",
+    "02_c_sad_sad_01",
+    "02_c_kime_sad_01",
+    "02_sc_sad_smile_01",
+    "02_sc_kime_smile_01",
+    "02_sc_sad_sad_01",
+    "03_c_sad_smile_01",
+    "03_sc_sad_smile_01",
+    "03_c_kime_smile_01",
+    "03_c_sad_sad_01",
+    "03_c_kime_sad_01",
+    "04_c_sad_smile_01",
+    "04_c_kime_smile_01",
+    "04_c_sad_sad_01",
+    "04_c_kime_sad_01",
+    "27_c_smile_smile_01",
+    "27_c_sad_smile_01",
+    "27_c_kime_smile_01",
+    "27_c_sad_sad_01",
+    "27_c_kime_sad_01",
+    "27_sc_sad_smile_01",
+    "27_sc_sad_sad_01",
+    "05_wink_01",
+    "05_sc_kime_sad_01",
+    "05_sc_sad_smile_01",
+    "05_sc_sad_sad_01",
+    "05_c_sad_smile_01",
+    "05_c_kime_smile_01",
+    "05_sc_kime_smile_01",
+    "05_c_sad_sad_01",
+    "05_c_kime_sad_01",
+    "06_wink_01",
+    "06_c_sad_smile_01",
+    "06_c_kime_smile_01",
+    "06_c_sad_sad_01",
+    "06_c_kime_sad_01",
+    "06_sc_sad_smile_01",
+    "06_sc_sad_sad_01",
+    "07_wink_01",
+    "07_c_sad_smile_01",
+    "07_c_kime_smile_01",
+    "07_c_sad_sad_01",
+    "07_c_kime_sad_01",
+    "07_sc_sad_smile_01",
+    "07_sc_kime_smile_01",
+    "07_sc_sad_sad_01",
+    "08_wink_01",
+    "08_c_sad_smile_01",
+    "08_c_kime_smile_01",
+    "08_c_sad_sad_01",
+    "08_c_kime_sad_01",
+    "08_sc_sad_smile_01",
+    "28_wink_01",
+    "28_c_smile_smile_01",
+    "28_c_sad_smile_01",
+    "28_c_kime_smile_01",
+    "28_c_sad_sad_01",
+    "28_c_kime_sad_01",
+    "28_sc_sad_smile_01",
+    "28_sc_sad_sad_01",
+    "09_c_sad_smile_01",
+    "09_c_kime_smile_01",
+    "09_c_sad_sad_01",
+    "09_c_kime_sad_01",
+    "09_sc_sad_smile_01",
+    "09_smile_eyeclose_01",
+    "10_wink_01",
+    "10_c_sad_smile_01",
+    "10_c_kime_smile_01",
+    "10_c_sad_sad_01",
+    "10_c_kime_sad_01",
+    "10_sc_sad_smile_01",
+    "10_sc_kime_smile_01",
+    "10_sc_kime_sad_01",
+    "10_sc_sad_sad_01",
+    "11_c_sad_smile_01",
+    "11_c_kime_smile_01",
+    "11_c_sad_sad_01",
+    "11_c_kime_sad_01",
+    "11_sc_sad_smile_01",
+    "12_c_smile_smile_01",
+    "12_eyeclose_01",
+    "12_c_sad_smile_01",
+    "12_c_kime_smile_01",
+    "12_c_sad_sad_01",
+    "12_c_kime_sad_01",
+    "29_smile_eyeclose_01",
+    "29_eyeclose_01",
+    "29_c_sad_smile_01",
+    "29_c_kime_smile_01",
+    "29_sc_sad_smile_01",
+    "29_c_sad_sad_01",
+    "29_c_kime_sad_01",
+    "29_sc_sad_sad_01",
+    "13_c_sad_sad_01",
+    "13_c_sad_smile_01",
+    "13_sc_sad_smile_01",
+    "13_sc_kime_smile_01",
+    "13_sc_kime_sad_01",
+    "13_sc_sad_sad_01",
+    "14_c_sad_smile_01",
+    "14_c_kime_smile_01",
+    "14_c_sad_sad_01",
+    "14_c_kime_sad_01",
+    "14_sc_sad_smile_01",
+    "14_sc_kime_smile_01",
+    "14_sc_sad_sad_01",
+    "15_eyeclose_01",
+    "15_smile_eyeclose_01",
+    "15_c_sad_smile_01",
+    "15_c_kime_smile_01",
+    "15_c_sad_sad_01",
+    "15_c_kime_sad_01",
+    "15_sc_sad_smile_01",
+    "15_sc_sad_sad_01",
+    "16_c_sad_smile_01",
+    "16_c_kime_smile_01",
+    "16_c_sad_sad_01",
+    "16_c_kime_sad_01",
+    "16_sc_sad_smile_01",
+    "30_c_sad_smile_01",
+    "30_c_kime_smile_01",
+    "30_c_sad_sad_01",
+    "30_c_kime_sad_01",
+    "30_sc_sad_smile_01",
+    "30_sc_kime_smile_01",
+    "30_sc_sad_sad_01",
+    "17_eyeclose_01",
+    "17_c_sad_sad_01",
+    "17_c_sad_smile_01",
+    "17_c_kime_sad_01",
+    "17_c_kime_smile_01",
+    "18_eyeclose_01",
+    "18_c_kime_sad_01",
+    "18_c_sad_sad_01",
+    "19_c_sad_smile_01",
+    "19_c_kime_smile_01",
+    "19_c_sad_sad_01",
+    "19_c_kime_sad_01",
+    "19_sc_sad_smile_01",
+    "19_sc_sad_sad_01",
+    "20_wink_01",
+    "20_c_smile_smile_01",
+    "20_c_sad_smile_01",
+    "20_c_kime_smile_01",
+    "20_c_sad_sad_01",
+    "20_c_kime_sad_01",
+    "20_sc_kime_smile_01",
+    "20_sc_sad_smile_01",
+    "20_sc_sad_sad_01",
+    "31_smile_eyeclose_01",
+    "31_eyeclose_01",
+    "31_c_sad_sad_01",
+    "31_c_kime_sad_01",
+    "21_c_smile_smile_01",
+    "21_c_sad_smile_01",
+    "21_c_kime_smile_01",
+    "21_sc_sad_smile_01",
+    "21_sc_kime_smile_01",
+    "21_c_sad_sad_01",
+    "21_c_kime_sad_01",
+    "21_sc_sad_sad_01",
+    "22_wink_01",
+    "22_c_smile_smile_01",
+    "22_c_sad_smile_01",
+    "22_c_kime_smile_01",
+    "22_sc_sad_smile_01",
+    "22_sc_kime_smile_01",
+    "22_c_sad_sad_01",
+    "22_c_kime_sad_01",
+    "22_c_bored_01",
+    "22_sc_sad_sad_01",
+    "23_wink_01",
+    "23_c_smile_smile_01",
+    "23_c_sad_smile_01",
+    "23_c_sad_sad_01",
+    "23_c_kime_smile_01",
+    "23_c_kime_sad_01",
+    "23_sc_sad_smile_01",
+    "23_sc_kime_smile_01",
+    "23_sc_sad_sad_01",
+    "24_wink_01",
+    "24_c_smile_smile_01",
+    "24_c_sad_smile_01",
+    "24_c_sad_sad_01",
+    "24_c_kime_smile_01",
+    "24_c_kime_sad_01",
+    "24_sc_sad_smile_01",
+    "24_sc_sad_sad_01",
+    "25_wink_01",
+    "25_c_sad_smile_01",
+    "25_c_sad_sad_01",
+    "25_c_kime_smile_01",
+    "25_c_kime_sad_01",
+    "25_sc_sad_smile_01",
+    "25_sc_sad_sad_01",
+    "26_wink_01",
+    "26_smile_eyeclose_01",
+    "26_c_smile_smile_01",
+    "26_c_sad_sad_01",
+    "26_c_kime_smile_01",
+    "26_c_kime_sad_01",
+    "26_sc_kime_smile_01",
+    "26_sc_sad_sad_01",
+    "01_smile_so_02",
+    "04_c_normal_smile_01",
+    "19_c_normal_smile_01",
+    "10_kime_sad_01",
+    "10_c_kime_sad_02",
+    "15_sc_normal_smile_01",
+    "15_smile_so_02",
+    "02_sc_kime_sad_01",
+    "02_wryly_02",
+    "41_eyeclose_01",
+    "41_c_smile_smile_01",
+    "41_smile_eyeclose_01",
+    "41_c_sad_smile_01",
+    "41_c_kime_sad_01",
+    "06_smile_so_02",
+    "07_disgust_02",
+    "18_sleepy_01",
+    "19_disgust_02",
+    "19_sleepy_01",
+    "20_sc_kime_sad_01",
+    "04_smile_so_02",
+    "04_smug_02",
+    "17_sad_01",
+    "17_wryly_02",
+    "51_eyeclose_01",
+    "04_smile_eyeclose_01",
+    "07_sc_kime_sad_01",
+    "06_sc_kime_smile_01",
+    "25_c_kime_01",
+    "24_sc_kime_smile_01",
+    "26_sc_sad_smile_01",
+    "13_eyeclose_01",
+    "16_c_kime_sad_02",
+    "20_smile_so_02",
+    "46_smile_01",
+    "10_smug_02",
+    "36_disgust_01",
+    "36_eyeclose_01",
+    "36_smile_eyeclose_01",
+    "22_sc_kime_sad_01",
+    "10_sad_01",
+    "11_sad_01",
+    "45_smile_01",
+    "45_sleepy_01",
+    "45_eyeclose_01",
+    "45_wryly_01",
+    "20_smug_02",
+    "21_smile_so_02",
+    "01_smile_so_03",
+    "03_smile_so_03",
+    "06_smile_so_03",
+    "05_smile_so_03",
+    "07_smile_so_02",
+    "08_smile_so_02",
+    "12_smile_so_02",
+    "11_smile_03",
+    "11_smug_01",
+    "13_smug_02",
+    "17_smile_so_02",
+    "17_wryly_03",
+    "19_wink_01",
+    "20_sad_01",
+    "20_angry_01",
+    "15_smile_so_03",
+    "15_smile_so_04",
+    "16_smile_so_02",
+    "16_c_wink_01",
+    "01_sad_01",
+    "01_wryly_03",
+    "02_wryly_03",
+    "02_sad_01",
+    "02_sc_sad_smile_02",
+    "03_sad_01",
+    "03_sad_03",
+    "03_sc_sad_smile_02",
+    "03_wryly_03",
+    "03_kime_01",
+    "04_sad_01",
+    "04_sad_02",
+    "27_c_kime_sad_02",
+    "03_smile_so_04",
+    "25_smug_01",
+    "25_smug_02",
+    "25_sc_kime_smile_01",
+    "17_c_kime_sad_02",
+    "17_kime_01",
+    "17_kime_02",
+    "19_smile_so_02"
+  ],
+  "blinkFacialControllList": [
+    {
+      "key": "happy_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_surp"
+      }
+    },
+    {
+      "key": "surp_c_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_surp_c"
+      }
+    },
+    {
+      "key": "crazy_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_crazy"
+      }
+    },
+    {
+      "key": "01_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "01_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "02_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "03_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "27_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "05_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "05_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "06_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "07_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "08_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "28_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "09_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "09_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "10_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "11_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "12_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "29_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "13_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "13_surp_c_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "13_angry_c_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "14_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "14_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "14_surprise_03",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "15_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "15_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "15_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "30_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "19_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "20_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "21_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "22_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "22_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "23_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "23_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "24_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "24_smile_sp_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "25_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "26_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "02_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "20_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "07_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "26_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "01_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_happy"
+      }
+    },
+    {
+      "key": "17_surprise_01",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_bikkuri"
+      }
+    },
+    {
+      "key": "16_surprise_02",
+      "value": {
+        "type": 1,
+        "bsName": "BS_eye.eye_bikkuri"
+      }
+    }
+  ],
+  "eyeMoveFacialControllList": [
+    {
+      "key": "eyeclose_t_01",
+      "value": {
+        "maxValue": 0.5,
+        "changeTime": 0.20000000298023224
+      }
+    },
+    {
+      "key": "sad_01",
+      "value": {
+        "maxValue": 0.5,
+        "changeTime": 0.20000000298023224
+      }
+    },
+    {
+      "key": "angry_01",
+      "value": {
+        "maxValue": 0.5,
+        "changeTime": 0.20000000298023224
+      }
+    },
+    {
+      "key": "bored_01",
+      "value": {
+        "maxValue": 0.5,
+        "changeTime": 0.20000000298023224
+      }
+    },
+    {
+      "key": "disgust_01",
+      "value": {
+        "maxValue": 0.5,
+        "changeTime": 0.20000000298023224
+      }
+    }
+  ],
+  "eyeballControlFaceList": [
+    "10_sad_01",
+    "20_smug_02",
+    "06_smile_so_03",
+    "09_smile_so_02",
+    "17_smile_so_02",
+    "17_wryly_03",
+    "01_sad_01",
+    "02_sad_01",
+    "03_sad_01",
+    "03_sad_03",
+    "04_sad_02",
+    "17_kime_01",
+    "17_kime_02"
+  ]
+}
