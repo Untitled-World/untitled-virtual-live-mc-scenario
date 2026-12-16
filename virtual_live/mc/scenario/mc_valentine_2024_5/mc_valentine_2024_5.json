@@ -1,0 +1,2629 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3335340778530982778
+  },
+  "m_Name": "mc_valentine_2024_5",
+  "Id": "mc_valentine_2024_5",
+  "characterSpawnEvents": [
+    {
+      "Id": 3,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": -1.0,
+        "y": 0.0,
+        "z": -0.6000000238418579
+      },
+      "HeadCostume3dId": 68129,
+      "BodyCostume3dId": 68130,
+      "RotationY": -180.0,
+      "effectKey": "",
+      "UseCharacterFade": 0
+    },
+    {
+      "Id": 4,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": -2.5,
+        "y": 0.0,
+        "z": 0.6000000238418579
+      },
+      "HeadCostume3dId": 68143,
+      "BodyCostume3dId": 68144,
+      "RotationY": -180.0,
+      "effectKey": "",
+      "UseCharacterFade": 0
+    },
+    {
+      "Id": 5,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": -0.6000000238418579
+      },
+      "HeadCostume3dId": 68151,
+      "BodyCostume3dId": 68152,
+      "RotationY": -180.0,
+      "effectKey": "",
+      "UseCharacterFade": 0
+    },
+    {
+      "Id": 6,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": 2.5,
+        "y": 0.0,
+        "z": 0.6000000238418579
+      },
+      "HeadCostume3dId": 68153,
+      "BodyCostume3dId": 68154,
+      "RotationY": -180.0,
+      "effectKey": "",
+      "UseCharacterFade": 0
+    },
+    {
+      "Id": 7,
+      "Time": 0.0,
+      "Duration": 1.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_apose_wait_01",
+      "Position": {
+        "x": -7.800000190734863,
+        "y": 0.0,
+        "z": -1.0
+      },
+      "HeadCostume3dId": 128,
+      "BodyCostume3dId": 56,
+      "RotationY": 97.2531967163086,
+      "effectKey": "",
+      "UseCharacterFade": 1
+    },
+    {
+      "Id": 8,
+      "Time": 0.10000000149011612,
+      "Duration": 1.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_apose_wait_01",
+      "Position": {
+        "x": 8.0,
+        "y": 0.0,
+        "z": -1.0
+      },
+      "HeadCostume3dId": 131,
+      "BodyCostume3dId": 62,
+      "RotationY": -97.00126647949219,
+      "effectKey": "",
+      "UseCharacterFade": 1
+    }
+  ],
+  "characterUnspawnEvents": [
+    {
+      "Id": 223,
+      "Time": 77.4000015258789,
+      "Duration": 0.5,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "effectKey": "",
+      "UseCharacterFade": 1
+    },
+    {
+      "Id": 224,
+      "Time": 75.9000015258789,
+      "Duration": 0.5,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "effectKey": "",
+      "UseCharacterFade": 1
+    },
+    {
+      "Id": 225,
+      "Time": 75.4000015258789,
+      "Duration": 0.5,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "effectKey": "",
+      "UseCharacterFade": 1
+    },
+    {
+      "Id": 226,
+      "Time": 79.9000015258789,
+      "Duration": 1.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "effectKey": "",
+      "UseCharacterFade": 1
+    },
+    {
+      "Id": 227,
+      "Time": 80.9000015258789,
+      "Duration": 1.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "effectKey": "",
+      "UseCharacterFade": 1
+    },
+    {
+      "Id": 228,
+      "Time": 81.9000015258789,
+      "Duration": 1.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "effectKey": "",
+      "UseCharacterFade": 1
+    }
+  ],
+  "characterMoveEvents": [
+    {
+      "Id": 16,
+      "Time": 0.20000000298023224,
+      "Duration": 0.6676684617996216,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wavehand_03",
+      "Position": {
+        "x": -0.44999998807907104,
+        "y": 0.0,
+        "z": -1.2999999523162842
+      },
+      "MoveKey": "w_normal_walk_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 17,
+      "Time": 0.0,
+      "Duration": 1.8140079975128174,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wavehand_01",
+      "Position": {
+        "x": -1.2999999523162842,
+        "y": 0.0,
+        "z": -1.5
+      },
+      "MoveKey": "w_normal_walk_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 18,
+      "Time": 0.5,
+      "Duration": 1.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wavehand_02",
+      "Position": {
+        "x": 0.4000000059604645,
+        "y": 0.0,
+        "z": -1.399999976158142
+      },
+      "MoveKey": "w_normal_walk_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 19,
+      "Time": 0.0,
+      "Duration": 2.41867733001709,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wavehand_03",
+      "Position": {
+        "x": 1.2999999523162842,
+        "y": 0.0,
+        "z": -1.5
+      },
+      "MoveKey": "w_normal_walk_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 20,
+      "Time": 0.0,
+      "Duration": 2.816025733947754,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_gutspose_01",
+      "Position": {
+        "x": -2.200000047683716,
+        "y": 0.0,
+        "z": -1.600000023841858
+      },
+      "MoveKey": "m_normal_walk_02",
+      "RotationY": 105.06848907470703
+    },
+    {
+      "Id": 21,
+      "Time": 0.10000000149011612,
+      "Duration": 2.915476083755493,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_clap_01",
+      "Position": {
+        "x": 2.200000047683716,
+        "y": 0.0,
+        "z": -1.600000023841858
+      },
+      "MoveKey": "m_normal_walk_02",
+      "RotationY": -105.06848907470703
+    },
+    {
+      "Id": 205,
+      "Time": 73.4000015258789,
+      "Duration": 3.6055514812469482,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_apose_wait_01",
+      "Position": {
+        "x": -9.0,
+        "y": 0.0,
+        "z": -4.0
+      },
+      "MoveKey": "m_normal_walk_02",
+      "RotationY": -109.44003295898438
+    },
+    {
+      "Id": 209,
+      "Time": 74.4000015258789,
+      "Duration": 4.289303779602051,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": -9.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "MoveKey": "w_normal_walk_03",
+      "RotationY": -127.7468032836914
+    },
+    {
+      "Id": 213,
+      "Time": 73.9000015258789,
+      "Duration": 4.0478386878967285,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": -9.0,
+        "y": 0.0,
+        "z": -4.0
+      },
+      "MoveKey": "w_normal_walk_03",
+      "RotationY": -145.0079803466797
+    },
+    {
+      "Id": 218,
+      "Time": 74.4000015258789,
+      "Duration": 9.419129371643066,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": -9.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "MoveKey": "w_normal_walk_01",
+      "RotationY": -116.07536315917969
+    },
+    {
+      "Id": 220,
+      "Time": 74.70000457763672,
+      "Duration": 10.312129020690918,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "Position": {
+        "x": -9.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "MoveKey": "w_normal_walk_01",
+      "RotationY": -113.60018920898438
+    },
+    {
+      "Id": 222,
+      "Time": 74.9000015258789,
+      "Duration": 11.20713996887207,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "m_apose_wait_01",
+      "Position": {
+        "x": -9.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "MoveKey": "m_normal_walk_01",
+      "RotationY": -111.44773864746094
+    }
+  ],
+  "characterRotateEvents": [
+    {
+      "Id": 44,
+      "Time": 8.0,
+      "Duration": 0.800000011920929,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 49,
+      "Time": 8.199999809265137,
+      "Duration": 0.800000011920929,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 79,
+      "Time": 36.099998474121094,
+      "Duration": 0.800000011920929,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -100.30484771728516
+    },
+    {
+      "Id": 87,
+      "Time": 38.599998474121094,
+      "Duration": 0.800000011920929,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": 144.38914489746094
+    },
+    {
+      "Id": 90,
+      "Time": 39.29999923706055,
+      "Duration": 0.800000011920929,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": 125.53767395019531
+    },
+    {
+      "Id": 93,
+      "Time": 39.5,
+      "Duration": 0.800000011920929,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": 100.30484771728516
+    },
+    {
+      "Id": 105,
+      "Time": 43.39999771118164,
+      "Duration": 0.800000011920929,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 107,
+      "Time": 42.39999771118164,
+      "Duration": 0.800000011920929,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 109,
+      "Time": 43.099998474121094,
+      "Duration": 0.800000011920929,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -144.16233825683594
+    },
+    {
+      "Id": 111,
+      "Time": 42.099998474121094,
+      "Duration": 0.800000011920929,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -125.53767395019531
+    },
+    {
+      "Id": 140,
+      "Time": 54.70000076293945,
+      "Duration": 0.800000011920929,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 153,
+      "Time": 57.20000076293945,
+      "Duration": 0.800000011920929,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 154,
+      "Time": 53.0,
+      "Duration": 0.800000011920929,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 155,
+      "Time": 56.0,
+      "Duration": 0.800000011920929,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 190,
+      "Time": 63.70000076293945,
+      "Duration": 0.800000011920929,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": 135.0
+    },
+    {
+      "Id": 191,
+      "Time": 64.30000305175781,
+      "Duration": 0.800000011920929,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookleft_01",
+      "RotationY": 105.06848907470703
+    },
+    {
+      "Id": 192,
+      "Time": 64.0,
+      "Duration": 0.800000011920929,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -116.07536315917969
+    },
+    {
+      "Id": 193,
+      "Time": 65.0999984741211,
+      "Duration": 0.800000011920929,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -113.60018920898438
+    },
+    {
+      "Id": 194,
+      "Time": 64.5999984741211,
+      "Duration": 0.800000011920929,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -111.44773864746094
+    },
+    {
+      "Id": 203,
+      "Time": 72.80000305175781,
+      "Duration": 0.800000011920929,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_02",
+      "RotationY": -109.44003295898438
+    },
+    {
+      "Id": 207,
+      "Time": 70.70000457763672,
+      "Duration": 0.800000011920929,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -127.7468032836914
+    },
+    {
+      "Id": 211,
+      "Time": 69.4000015258789,
+      "Duration": 0.800000011920929,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationKey": "w_lookright_01",
+      "RotationY": -145.0079803466797
+    }
+  ],
+  "characterMotionEvents": [
+    {
+      "Id": 26,
+      "Time": 5.199999809265137,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 27,
+      "Time": 5.0,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 28,
+      "Time": 5.5,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 29,
+      "Time": 5.800000190734863,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": 105.06848907470703
+    },
+    {
+      "Id": 32,
+      "Time": 6.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_nod06",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 39,
+      "Time": 10.699999809265137,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_pure_nob_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 40,
+      "Time": 9.699999809265137,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_normal_hear_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 41,
+      "Time": 11.0,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_adult_nod_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 42,
+      "Time": 10.300000190734863,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_cool_happy_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 46,
+      "Time": 10.0,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 47,
+      "Time": 7.699999809265137,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": -105.06848907470703
+    },
+    {
+      "Id": 51,
+      "Time": 10.5,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 52,
+      "Time": 13.699999809265137,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_cute_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 53,
+      "Time": 14.300000190734863,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_normal_wait_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 54,
+      "Time": 12.5,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 55,
+      "Time": 14.0,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 56,
+      "Time": 13.5,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_adult_tilthead02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 59,
+      "Time": 18.5,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_pure_nob_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 60,
+      "Time": 15.0,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 63,
+      "Time": 20.100000381469727,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "eyeclose_01",
+      "MotionKey": "w_pure_relieved_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 65,
+      "Time": 24.100000381469727,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_cute_question_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 66,
+      "Time": 26.799999237060547,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "w_cute_tilthead03",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 67,
+      "Time": 22.100000381469727,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wait_04",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 70,
+      "Time": 30.399999618530273,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_normal_nod_07",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 71,
+      "Time": 33.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_normal_decide_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 72,
+      "Time": 35.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_nod06",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 73,
+      "Time": 35.599998474121094,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "w_adult_nod_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 74,
+      "Time": 35.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_cool_gutspose_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 75,
+      "Time": 35.900001525878906,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_adult_nod_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 81,
+      "Time": 37.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_explan_01",
+      "RotationY": -100.30484771728516
+    },
+    {
+      "Id": 84,
+      "Time": 39.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "m_adult_nod_01",
+      "RotationY": -100.30484771728516
+    },
+    {
+      "Id": 85,
+      "Time": 38.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wait_04",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 88,
+      "Time": 38.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "w_cute_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 91,
+      "Time": 38.5,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 94,
+      "Time": 38.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 96,
+      "Time": 37.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_wait_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 101,
+      "Time": 40.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "m_adult_nod_01",
+      "RotationY": 100.30484771728516
+    },
+    {
+      "Id": 103,
+      "Time": 43.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_tilthead06",
+      "RotationY": 100.30484771728516
+    },
+    {
+      "Id": 112,
+      "Time": 42.19999694824219,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": -100.30484771728516
+    },
+    {
+      "Id": 115,
+      "Time": 45.5,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "w_cute_angry_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 116,
+      "Time": 47.0,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_cute_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 119,
+      "Time": 46.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_normal_wait_01",
+      "RotationY": 100.30484771728516
+    },
+    {
+      "Id": 125,
+      "Time": 48.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_pure_happy_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 127,
+      "Time": 49.0,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_adult_tilthead02",
+      "RotationY": -144.16233825683594
+    },
+    {
+      "Id": 131,
+      "Time": 48.5,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_adult_nod_01",
+      "RotationY": 100.30484771728516
+    },
+    {
+      "Id": 133,
+      "Time": 48.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "m_tsukasa_nod02",
+      "RotationY": -100.30484771728516
+    },
+    {
+      "Id": 135,
+      "Time": 49.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_cool_tilthead_04",
+      "RotationY": -125.53767395019531
+    },
+    {
+      "Id": 138,
+      "Time": 53.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -125.53767395019531
+    },
+    {
+      "Id": 141,
+      "Time": 55.0,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_pure_nob_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 142,
+      "Time": 52.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_normal_wait_04",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 145,
+      "Time": 52.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -144.16233825683594
+    },
+    {
+      "Id": 147,
+      "Time": 52.0,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_normal_wait_01",
+      "RotationY": 100.30484771728516
+    },
+    {
+      "Id": 149,
+      "Time": 51.5,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": -100.30484771728516
+    },
+    {
+      "Id": 162,
+      "Time": 57.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_pure_nob_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 163,
+      "Time": 58.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_happy_nod_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 164,
+      "Time": 57.5,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "m_normal_gutspose_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 165,
+      "Time": 58.0,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_adult_nod_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 166,
+      "Time": 58.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "w_normal_decide_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 167,
+      "Time": 58.5,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "m_adult_nod_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 173,
+      "Time": 60.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 174,
+      "Time": 62.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_normal_understand_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 177,
+      "Time": 64.19999694824219,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 180,
+      "Time": 63.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_cute_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 181,
+      "Time": 63.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 182,
+      "Time": 63.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "smile_01",
+      "MotionKey": "w_normal_wait_02",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 183,
+      "Time": 64.5999984741211,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_normal_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 184,
+      "Time": 64.0999984741211,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": -180.0
+    },
+    {
+      "Id": 198,
+      "Time": 68.0999984741211,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_eyeclose_01",
+      "MotionKey": "m_len_jump_01",
+      "RotationY": 105.06848907470703
+    },
+    {
+      "Id": 200,
+      "Time": 69.9000015258789,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "m_normal_gutspose_02",
+      "RotationY": 105.06848907470703
+    },
+    {
+      "Id": 201,
+      "Time": 72.20000457763672,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "smile_01",
+      "MotionKey": "m_apose_wait_01",
+      "RotationY": 105.06848907470703
+    }
+  ],
+  "characterTalkEvents": [
+    {
+      "Id": 31,
+      "Time": 6.5,
+      "Duration": 3.9000000953674316,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "みんな、楽しんでくれたかしら？",
+      "VoiceKey": "voice_mc_2024valentine_42_24_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 58,
+      "Time": 14.5,
+      "Duration": 6.099999904632568,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "よかった！\nみんなもたくさん盛り上げてくれて、ありがとう！",
+      "VoiceKey": "voice_mc_2024valentine_43_21_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 64,
+      "Time": 20.600000381469727,
+      "Duration": 6.900000095367432,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "大切な人に大切な想いを伝えるのって、\nすーっごく勇気がいるよね！",
+      "VoiceKey": "voice_mc_2024valentine_44_22_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 69,
+      "Time": 28.100000381469727,
+      "Duration": 7.699999809265137,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "——でも、歌みたいにまっすぐ伝えれば大丈夫！\nあなたの想いは、ちゃんと伝わるよ！",
+      "VoiceKey": "voice_mc_2024valentine_45_22_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 83,
+      "Time": 37.29999923706055,
+      "Duration": 3.799999952316284,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "リン達の想いは、僕達にも伝わったよ",
+      "VoiceKey": "voice_mc_2024valentine_46_26_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 102,
+      "Time": 41.099998474121094,
+      "Duration": 4.400000095367432,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "うん！\nすっごくハッピーな気持ちになっちゃった！",
+      "VoiceKey": "voice_mc_2024valentine_47_23_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 114,
+      "Time": 45.5,
+      "Duration": 3.700000047683716,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "本当！？　ふたりともありがとう！",
+      "VoiceKey": "voice_mc_2024valentine_48_22_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 137,
+      "Time": 50.70000076293945,
+      "Duration": 7.699999809265137,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "でも、まだまだバレンタインはこれからよ！\nみんなも素敵な時間を過ごしてちょうだいね！",
+      "VoiceKey": "voice_mc_2024valentine_49_25_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 176,
+      "Time": 62.70000076293945,
+      "Duration": 5.699999809265137,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "そうだ、向こうにチョコを用意してあるんだ。\nみんなで行こうよ！",
+      "VoiceKey": "voice_mc_2024valentine_50_21_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    },
+    {
+      "Id": 199,
+      "Time": 68.4000015258789,
+      "Duration": 4.800000190734863,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Serif": "やった！\nそれじゃ、しゅっぱーつ！",
+      "VoiceKey": "voice_mc_2024valentine_51_23_piapro",
+      "SameId": 0,
+      "IsSame": 0
+    }
+  ],
+  "characterIntaractionEvents": [],
+  "effectMCEvents": [],
+  "lightEvents": [
+    {
+      "Id": 2,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 0,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 9,
+      "Time": 0.10000000149011612,
+      "Duration": 0.20000000298023224,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 0,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 10,
+      "Time": 0.10000000149011612,
+      "Duration": 0.20000000298023224,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 11,
+      "Time": 0.10000000149011612,
+      "Duration": 0.20000000298023224,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 12,
+      "Time": 0.10000000149011612,
+      "Duration": 0.20000000298023224,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 13,
+      "Time": 0.10000000149011612,
+      "Duration": 0.20000000298023224,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 14,
+      "Time": 0.10000000149011612,
+      "Duration": 0.10000000149011612,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 15,
+      "Time": 0.20000000298023224,
+      "Duration": 0.10000000149011612,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 1.0
+    },
+    {
+      "Id": 229,
+      "Time": 79.4000015258789,
+      "Duration": 2.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 0,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 230,
+      "Time": 76.4000015258789,
+      "Duration": 0.5,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 231,
+      "Time": 75.9000015258789,
+      "Duration": 0.5,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 232,
+      "Time": 75.4000015258789,
+      "Duration": 0.5,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 233,
+      "Time": 77.9000015258789,
+      "Duration": 1.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 234,
+      "Time": 78.9000015258789,
+      "Duration": 1.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    },
+    {
+      "Id": 235,
+      "Time": 79.9000015258789,
+      "Duration": 1.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "Target": 1,
+      "LightColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+      },
+      "RimColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "Intensity": 0.0
+    }
+  ],
+  "soundEvents": [
+    {
+      "Id": 36,
+      "Time": 10.199999809265137,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "SoundKey": "SE_VL_SCE_077"
+    },
+    {
+      "Id": 170,
+      "Time": 58.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "SoundKey": "SE_VL_SCE_079"
+    }
+  ],
+  "bgmEvents": [],
+  "audienceEvents": [
+    {
+      "Id": 25,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 35
+    },
+    {
+      "Id": 35,
+      "Time": 9.300000190734863,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 1
+    },
+    {
+      "Id": 38,
+      "Time": 10.199999809265137,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 6
+    },
+    {
+      "Id": 62,
+      "Time": 17.0,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 1
+    },
+    {
+      "Id": 77,
+      "Time": 35.599998474121094,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 35
+    },
+    {
+      "Id": 99,
+      "Time": 40.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 1
+    },
+    {
+      "Id": 129,
+      "Time": 49.0,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 35
+    },
+    {
+      "Id": 169,
+      "Time": 53.5,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 1
+    },
+    {
+      "Id": 172,
+      "Time": 58.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 10
+    },
+    {
+      "Id": 196,
+      "Time": 65.5,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 1
+    },
+    {
+      "Id": 238,
+      "Time": 72.80000305175781,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 35
+    },
+    {
+      "Id": 241,
+      "Time": 87.90714263916016,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "MotionId": 1
+    }
+  ],
+  "stageObjectSpawnEvents": [],
+  "globalSpotlightEvents": [
+    {
+      "Id": 1,
+      "Time": 0.0,
+      "Duration": 0.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "CenterPosition": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": -10.0
+      },
+      "FadeStartRadius": 12.0,
+      "FadeEndRadius": 13.0
+    }
+  ],
+  "aisacEvents": [
+    {
+      "Id": 22,
+      "Time": 0.0,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 0,
+      "Volume": 0.0
+    },
+    {
+      "Id": 23,
+      "Time": 0.0,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 1.0
+    },
+    {
+      "Id": 24,
+      "Time": 0.5,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 2,
+      "Volume": 1.0
+    },
+    {
+      "Id": 33,
+      "Time": 6.5,
+      "Duration": 3.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.0
+    },
+    {
+      "Id": 34,
+      "Time": 6.5,
+      "Duration": 3.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 2,
+      "Volume": 0.0
+    },
+    {
+      "Id": 37,
+      "Time": 10.199999809265137,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.5
+    },
+    {
+      "Id": 61,
+      "Time": 14.5,
+      "Duration": 3.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.0
+    },
+    {
+      "Id": 76,
+      "Time": 35.599998474121094,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 1.0
+    },
+    {
+      "Id": 98,
+      "Time": 37.29999923706055,
+      "Duration": 3.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.0
+    },
+    {
+      "Id": 128,
+      "Time": 49.0,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 3,
+      "Volume": 1.0
+    },
+    {
+      "Id": 168,
+      "Time": 50.70000076293945,
+      "Duration": 3.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 3,
+      "Volume": 0.0
+    },
+    {
+      "Id": 171,
+      "Time": 58.20000076293945,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.5
+    },
+    {
+      "Id": 195,
+      "Time": 62.70000076293945,
+      "Duration": 3.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.0
+    },
+    {
+      "Id": 236,
+      "Time": 72.80000305175781,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 1.0
+    },
+    {
+      "Id": 237,
+      "Time": 72.80000305175781,
+      "Duration": 0.5,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 2,
+      "Volume": 1.0
+    },
+    {
+      "Id": 239,
+      "Time": 86.10713958740234,
+      "Duration": 2.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 1,
+      "Volume": 0.0
+    },
+    {
+      "Id": 240,
+      "Time": 86.10713958740234,
+      "Duration": 2.0,
+      "Character3dId": -1,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "AisacKey": 2,
+      "Volume": 0.0
+    }
+  ],
+  "screenFadeEvents": [],
+  "startLookAtByPosEvents": [
+    {
+      "Id": 43,
+      "Time": 7.5,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "pos": {
+        "x": -2.200000047683716,
+        "y": 1.5,
+        "z": -4.699999809265137
+      },
+      "speedRate": 1.0
+    },
+    {
+      "Id": 48,
+      "Time": 7.699999809265137,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "pos": {
+        "x": 2.200000047683716,
+        "y": 1.5,
+        "z": -4.699999809265137
+      },
+      "speedRate": 1.0
+    },
+    {
+      "Id": 139,
+      "Time": 54.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "pos": {
+        "x": 1.2999999523162842,
+        "y": 1.5,
+        "z": -4.599999904632568
+      },
+      "speedRate": 1.0
+    },
+    {
+      "Id": 151,
+      "Time": 56.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "pos": {
+        "x": -2.200000047683716,
+        "y": 1.5,
+        "z": -4.699999809265137
+      },
+      "speedRate": 1.0
+    },
+    {
+      "Id": 152,
+      "Time": 55.5,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "pos": {
+        "x": 2.200000047683716,
+        "y": 1.5,
+        "z": -4.699999809265137
+      },
+      "speedRate": 1.0
+    },
+    {
+      "Id": 202,
+      "Time": 72.20000457763672,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "pos": {
+        "x": -9.0,
+        "y": 1.5,
+        "z": -4.0
+      },
+      "speedRate": 1.0
+    }
+  ],
+  "startLookAtByAngleEvents": [],
+  "startLookAtByCharaEvents": [
+    {
+      "Id": 78,
+      "Time": 35.599998474121094,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 150,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 86,
+      "Time": 38.099998474121094,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 89,
+      "Time": 38.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 92,
+      "Time": 39.0,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 95,
+      "Time": 38.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 97,
+      "Time": 38.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 104,
+      "Time": 42.89999771118164,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 106,
+      "Time": 41.89999771118164,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 108,
+      "Time": 42.599998474121094,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 110,
+      "Time": 41.599998474121094,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 113,
+      "Time": 42.19999694824219,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 117,
+      "Time": 47.0,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 118,
+      "Time": 47.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 150,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 120,
+      "Time": 46.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 150,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 121,
+      "Time": 46.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 150,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 122,
+      "Time": 46.0,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 150,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 123,
+      "Time": 46.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 150,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 143,
+      "Time": 52.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 1372,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 144,
+      "Time": 52.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 1372,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 146,
+      "Time": 52.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 1372,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 148,
+      "Time": 52.0,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 1372,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 150,
+      "Time": 51.5,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 1372,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 178,
+      "Time": 64.19999694824219,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 179,
+      "Time": 66.19999694824219,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 31,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 185,
+      "Time": 63.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 144,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 186,
+      "Time": 63.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 144,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 187,
+      "Time": 63.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 144,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 188,
+      "Time": 64.5999984741211,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 144,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 189,
+      "Time": 64.0999984741211,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 144,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 206,
+      "Time": 70.20000457763672,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 210,
+      "Time": 68.9000015258789,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 214,
+      "Time": 69.5,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 215,
+      "Time": 69.9000015258789,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    },
+    {
+      "Id": 216,
+      "Time": 69.20000457763672,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "targetCharacter3dId": 28,
+      "speedRate": 1.0
+    }
+  ],
+  "startLookAtByPlayerEvents": [],
+  "stopLookAtEvents": [
+    {
+      "Id": 45,
+      "Time": 8.199999809265137,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 50,
+      "Time": 8.399999618530273,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 80,
+      "Time": 36.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 100,
+      "Time": 40.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 124,
+      "Time": 48.29999923706055,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 126,
+      "Time": 49.0,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 130,
+      "Time": 48.5,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 132,
+      "Time": 48.79999923706055,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 134,
+      "Time": 49.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 156,
+      "Time": 57.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 157,
+      "Time": 56.60000228881836,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 158,
+      "Time": 57.400001525878906,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 159,
+      "Time": 55.70000076293945,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 160,
+      "Time": 54.900001525878906,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 161,
+      "Time": 56.20000076293945,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 197,
+      "Time": 68.0999984741211,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 204,
+      "Time": 73.0,
+      "Duration": 0.0,
+      "Character3dId": 28,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 208,
+      "Time": 74.4000015258789,
+      "Duration": 0.0,
+      "Character3dId": 144,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 212,
+      "Time": 73.9000015258789,
+      "Duration": 0.0,
+      "Character3dId": 150,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 217,
+      "Time": 74.4000015258789,
+      "Duration": 0.0,
+      "Character3dId": 1371,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 219,
+      "Time": 74.70000457763672,
+      "Duration": 0.0,
+      "Character3dId": 1372,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    },
+    {
+      "Id": 221,
+      "Time": 74.9000015258789,
+      "Duration": 0.0,
+      "Character3dId": 31,
+      "FaicialKey": "",
+      "MotionKey": "",
+      "speedRate": 1.0
+    }
+  ]
+}
